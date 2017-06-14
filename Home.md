@@ -1,4 +1,3 @@
-## SIOB 278 | Spring 2017 Ocean ‘Omics: Metagenome Data Processing & Analysis Workshop
 
 Eric Allen and Jessica Blanton, SIO, Spring 2017
 
@@ -7,7 +6,7 @@ All slides and tutorials will be made available here as the course progresses
 | [Week 1](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/#week-1-april-4-introduction-to-metagenomics-research-questions-and-experimental-design)
  | [Week 2](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/#week-2-april-12-data-types-expectations-and-quality-control)
  | [Week 3](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/#week-3-april-19-assembly-of-metagenome-sequence-data)
- | [Week 4](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/#week-4-april-26-check-point-1--research-questions-discussion-and-papers) | [Week 5](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics:-Metagenome-Data-Processing-&-Analysis-Workshop#week-5-may-3-gene-prediction-and-functional-annotation-of-assembled-contigs--scaffolds) | [Week 6](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics:-Metagenome-Data-Processing-&-Analysis-Workshop#week-6-may-10-binning-of-assembled-sequences-i-dna-compositional-metrics) | [Week 7](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics:-Metagenome-Data-Processing-&-Analysis-Workshop#week-7-may-17-binning-of-assembled-sequences-ii-phylogenetic-assignments) |
+ | [Week 4](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics%3A-Metagenome-Data-Processing-%26-Analysis-Workshop/#week-4-april-26-check-point-1--research-questions-discussion-and-papers) | [Week 5](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics:-Metagenome-Data-Processing-&-Analysis-Workshop#week-5-may-3-gene-prediction-and-functional-annotation-of-assembled-contigs--scaffolds) | [Week 6](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics:-Metagenome-Data-Processing-&-Analysis-Workshop#week-6-may-10-binning-of-assembled-sequences-i-dna-compositional-metrics) | [Week 7](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics:-Metagenome-Data-Processing-&-Analysis-Workshop#week-7-may-17-binning-of-assembled-sequences-ii-phylogenetic-assignments) | [Week 8](https://github.com/Open-Data-Science-at-SIO/BUG-Resources/wiki/SIOB-278-%7C-Spring-2017-Ocean-%E2%80%98Omics:-Metagenome-Data-Processing-&-Analysis-Workshop#week-8-may-31-check-point-2-research-questions-data-visualization-examples) |
 
 ---
 
@@ -70,7 +69,7 @@ Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark 
 
 **Slides:**
 
-- [Project check-in, assembly eval slides - JB EA](https://www.dropbox.com/s/zpg55phplmq0wt3/Week4_checkin_assembly_assessment_slides.pdf)
+- [Project checkin, assembly eval slides - JB EA](https://www.dropbox.com/s/zpg55phplmq0wt3/Week4_checkin_assembly_assessment_slides.pdf)
 
 **Review in class**
 - Independent dataset fastqc outputs before/after trimming
@@ -104,8 +103,14 @@ Sangwan N, Xia F, Gilbert JA. Recovering complete and draft population genomes f
 ### Week 7, May 17: Binning of assembled sequences II: phylogenetic assignments
 
 **Slides:** 
-TBA
+
+- [Binning of assembled sequences II: phylogenetic assignment](https://www.dropbox.com/s/bmjdbo5f0vy2hiw/Week_VII_BinningII_phylogenetic_assignments.pdf)
 
 **Tutorials:**
 
 - [Binning with phylogenetic associations](https://www.dropbox.com/s/foly3fuik5nzho1/WeekVII_Binning_II_Phylogenetic_associations_v1.html) 
+
+### Week 8, May 31: Check point 2: Research questions, Data Visualization examples
+
+**Slides:** 
+- [Data Visualization](https://www.dropbox.com/s/q55v38m9eva2e0b/Week%20VIII%20Check-in2%20%26%20Data%20Visualization.pdf)
