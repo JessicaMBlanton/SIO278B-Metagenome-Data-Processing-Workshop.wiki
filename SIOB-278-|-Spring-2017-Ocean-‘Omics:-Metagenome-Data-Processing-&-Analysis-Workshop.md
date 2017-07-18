@@ -45,8 +45,8 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 **Tutorials:**
 
-- [AWS Educate tutorial- JB](https://www.dropbox.com/s/u2i58dk1sm3739o/AWS_Educate_tutorial_v2.html)
-- [Explore and QC data- JB](https://www.dropbox.com/s/oupoj7m4qjmvy43/WeekII_QC_your_data_tutorial_v2.html)
+- [AWS Educate tutorial- JB](SIO278B-Metagenome-Data-Processing-Workshop/tutorials/WeekI_AWS_Educate_tutorial.md)
+- [Explore and QC data- JB](SIO278B-Metagenome-Data-Processing-Workshop/tutorials/WeekII_QC_your_data_tutorial.md)
 
 ---
 ### Week 3, April 19: Assembly of metagenome sequence data
@@ -55,9 +55,9 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 **Tutorials:** 
 
-- [Downsample data and Assemble with MEGAHIT](https://www.dropbox.com/s/5iuc62c4xvmaahp/WeekIII_Run_MEGAHIT_assembly_tutorial_v1.html)
-- [Assembly evaluation- Length statistics](https://www.dropbox.com/s/lm5x9le854abg8k/Week_III_Assembly_evaluation_length_statistics_tutorial_v2.html)
-- [Assembly evaluation - BLAST rRNA hits](https://www.dropbox.com/s/1g6mkendmu4sx9h/Week_III_Assembly_evaluation_BLAST_rRNA_tutorial_v3.html)
+- [Downsample data and Assemble with MEGAHIT](SIO278B-Metagenome-Data-Processing-Workshop/tutorials/WeekIII_Assembly_eval/WeekIII_Run_MEGAHIT_assembly_tutorial.md)
+- [Assembly evaluation- Length statistics](SIO278B-Metagenome-Data-Processing-Workshop/tutorials/WeekIII_Assembly_eval/Week_III_Assembly_evaluation_length_statistics_tutorial.md)
+- [Assembly evaluation - BLAST rRNA hits](SIO278B-Metagenome-Data-Processing-Workshop/tutorials/WeekIII_Assembly_eval/Week_III_Assembly_evaluation_BLAST_rRNA_tutorial.md)
 
 **Readings:** 
 
