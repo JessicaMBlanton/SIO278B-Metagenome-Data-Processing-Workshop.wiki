@@ -45,8 +45,8 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 **Tutorials:**
 
-- [AWS Educate tutorial- JB](SIO278B-Metagenome-Data-Processing-Workshop/tutorials/WeekI_AWS_Educate_tutorial.md)
-- [Explore and QC data- JB](SIO278B-Metagenome-Data-Processing-Workshop/tutorials/WeekII_QC_your_data_tutorial.md)
+- [AWS Educate tutorial- JB](https://github.com/JessicaMBlanton/SIO278B-Metagenome-Data-Processing-Workshop/blob/master/tutorials/WeekI_AWS_Educate_tutorial.md)
+- [Explore and QC data- JB](https://github.com/JessicaMBlanton/SIO278B-Metagenome-Data-Processing-Workshop/blob/master/tutorials/WeekII_QC_your_data_tutorial.md)
 
 ---
 ### Week 3, April 19: Assembly of metagenome sequence data
@@ -55,9 +55,9 @@ Bragg L, Tyson GW. Metagenomics using next-generation sequencing. Methods in Mol
 
 **Tutorials:** 
 
-- [Downsample data and Assemble with MEGAHIT](SIO278B-Metagenome-Data-Processing-Workshop/tutorials/WeekIII_Assembly_eval/WeekIII_Run_MEGAHIT_assembly_tutorial.md)
-- [Assembly evaluation- Length statistics](SIO278B-Metagenome-Data-Processing-Workshop/tutorials/WeekIII_Assembly_eval/Week_III_Assembly_evaluation_length_statistics_tutorial.md)
-- [Assembly evaluation - BLAST rRNA hits](SIO278B-Metagenome-Data-Processing-Workshop/tutorials/WeekIII_Assembly_eval/Week_III_Assembly_evaluation_BLAST_rRNA_tutorial.md)
+- [Downsample data and Assemble with MEGAHIT](https://github.com/JessicaMBlanton/SIO278B-Metagenome-Data-Processing-Workshop/blob/master/tutorials/WeekIII_Assembly_eval/WeekIII_Run_MEGAHIT_assembly_tutorial.md)
+- [Assembly evaluation- Length statistics](https://github.com/JessicaMBlanton/SIO278B-Metagenome-Data-Processing-Workshop/blob/master/tutorials/WeekIII_Assembly_eval/Week_III_Assembly_evaluation_length_statistics_tutorial.md)
+- [Assembly evaluation - BLAST rRNA hits](https://github.com/JessicaMBlanton/SIO278B-Metagenome-Data-Processing-Workshop/blob/master/tutorials/WeekIII_Assembly_eval/Week_III_Assembly_evaluation_BLAST_rRNA_tutorial.md)
 
 **Readings:** 
 
@@ -80,8 +80,8 @@ Sczyrba et al. Critical Assessment of Metagenome Interpretation − a benchmark 
 **Slides:** [Gene prediction and annotation- EA](https://www.dropbox.com/s/97zvlf3dtmbvufx/Wk5_GenePrediction_Annotation_Intro_EA_slides.pdf)
 
 **Tutorials:**
-- [Gene prediction and annotation](https://www.dropbox.com/s/u3r1lcuwdigi88g/WeekV_%20Annotating_genes_with_Prokka_tutorial_v4.html)
-- [Exploring annotations with Artemis](https://www.dropbox.com/s/zh0fql2rxiy53ya/WeekV_Exploring_annotations_with_Artemis_v1.html)
+- [Gene prediction and annotation](https://github.com/JessicaMBlanton/SIO278B-Metagenome-Data-Processing-Workshop/blob/master/tutorials/WeekV_%20Annotating_genes_with_Prokka_tutorial.md)
+- [Exploring annotations with Artemis](https://github.com/JessicaMBlanton/SIO278B-Metagenome-Data-Processing-Workshop/blob/master/tutorials/Week_V_Gene_Prediction_and_functional_annotation/WeekV_Exploring_annotations_with_Artemis.md)
 
 **Readings:** 
 
