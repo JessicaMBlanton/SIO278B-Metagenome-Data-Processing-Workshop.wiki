@@ -91,9 +91,9 @@ Schnoes AM, et al. Annotation error in public databases: misannotation of molecu
 
 **Tutorials:**
 
-- [a. Mapping reads back to the assembly](https://www.dropbox.com/s/01y7flbbyj4tdbd/WeekVIa_Mapping_reads_back_to_the_assembly_v1.html) <-- do this one first!
-- [b. Simple binning with GC vs Coverage](https://www.dropbox.com/s/dhwc48zckgyopg1/WeekVIb_Simple_binning_with_GCvsCoverage_v3.html) <-- do this one second!
-- [c. Binning with MetaBAT](https://www.dropbox.com/s/o2ypaud02w8c60i/WeekVIc_binning_with_MetaBAT_v4.html) <-- we'll do this together in class!
+- [a. Mapping reads back to the assembly](https://github.com/JessicaMBlanton/SIO278B-Metagenome-Data-Processing-Workshop/blob/master/tutorials/WeekVI_binning_compositional_tutorials/WeekVIa_Mapping_reads_back_to_the_assembly.md) <-- do this one first!
+- [b. Simple binning with GC vs Coverage](https://github.com/JessicaMBlanton/SIO278B-Metagenome-Data-Processing-Workshop/blob/master/tutorials/WeekVI_binning_compositional_tutorials/WeekVIb_Simple_binning_GC_vs_Coverage.md) <-- do this one second!
+- [c. Binning with MetaBAT](https://github.com/JessicaMBlanton/SIO278B-Metagenome-Data-Processing-Workshop/blob/master/tutorials/WeekVI_binning_compositional_tutorials/WeekVIc_binning_with_MetaBAT.md) <-- we'll do this together in class!
 
 **Readings:** 
 
